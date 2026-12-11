@@ -1,1 +1,0 @@
-worker: python zeeno.py
